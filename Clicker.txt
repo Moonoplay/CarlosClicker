@@ -133,13 +133,13 @@ color:#f4e6c3;
 Resources
 *money
   name:Bitcoin
-  desc:Tout ce bitcoin est a toi, tu es riche!
+  desc:Ta monnaie. Dépense-la pour acheter des bâtiments et des améliorations : plus tu en as, plus tu peux en produire. Tout ce bitcoin est à toi, tu es riche !
   icon:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/output-onlinepngtools%20(1).png
 
 Buttons
 *bitcoin
   name:Bitcoin
-  desc:Appuie sur ce bouton pour miner du BTC
+  desc:Clique pour miner du BTC à la main : 1 Bitcoin par clic au départ. Les améliorations Souris multiplient ce gain.
   on click:yield 1 money
   class:bigButton
   icon:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/output-onlinepngtools.png
@@ -148,7 +148,7 @@ Buttons
 Buildings
 *printer
   name:Carlos
-  desc:Carlos mine des Bitcoins pour vous.
+  desc:Carlos mine des Bitcoins pour toi, sans jamais se plaindre. Produit 1 Bitcoin par seconde (avant bonus). Le prix augmente de 15 % à chaque exemplaire acheté.
   cost:20 money
   on tick:yield 1 money
   tag:person
@@ -156,7 +156,7 @@ Buildings
 
 *epicprinter
   name:Imprimante 3D
-  desc:Developpee par Carlos, elle imprime des bitcoins physiques!
+  desc:Développée par Carlos, elle imprime des bitcoins physiques. Produit 6 Bitcoin par seconde. Se débloque avec 3 Carlos.
   cost:150 money
   on tick:yield 6 money
   req:3 printer
@@ -165,7 +165,7 @@ Buildings
 
 *pcmig
   name:PC de Migwel
-  desc:Migwel prete son PC avec une GTX 1060 Ti pour miner en masse!
+  desc:Migwel prête son PC (GTX 1060 Ti) pour miner en masse. Produit 40 Bitcoin par seconde.
   cost:1100 money
   on tick:yield 40 money
   req:1 epicprinter
@@ -174,7 +174,7 @@ Buildings
 
 *garage
   name:Garage
-  desc:Un garage rempli de PC minant du Bitcoin.
+  desc:Un garage rempli de PC qui minent jour et nuit. Produit 250 Bitcoin par seconde.
   cost:8000 money
   on tick:yield 250 money
   req:1 pcmig
@@ -183,7 +183,7 @@ Buildings
 
 *superprinter
   name:Super Carlos
-  desc:Carlos a bu un Red Bull, il double sa productivite!
+  desc:Carlos a bu un Red Bull : il travaille bien plus vite. Produit 1 600 Bitcoin par seconde. Reçoit les bonus de Sandrine.
   cost:60000 money
   on tick:yield 1600 money
   req:1 garage
@@ -192,7 +192,7 @@ Buildings
 
 *gpufarm
   name:Ferme de GPU
-  desc:Des centaines de cartes graphiques ronronnent dans la cave.
+  desc:Des centaines de cartes graphiques ronronnent dans la cave. Produit 10 000 Bitcoin par seconde.
   cost:450000 money
   on tick:yield 10000 money
   req:1 superprinter
@@ -201,7 +201,7 @@ Buildings
 
 *xsix
   name:BMW X6 de Carlos
-  desc:X6 pour faire des go fast de BTC a haut risque.
+  desc:Le X6 de Carlos sert à faire des go fast de BTC à haut risque. Produit 65 000 Bitcoin par seconde.
   cost:3300000 money
   on tick:yield 65000 money
   req:1 gpufarm
@@ -210,7 +210,7 @@ Buildings
 
 *megaprinter
   name:Mega Carlos
-  desc:Carlos a clone ses bras pour miner plus vite!
+  desc:Carlos a cloné ses bras pour miner plus vite. Produit 420 000 Bitcoin par seconde. Reçoit les bonus de Sandrine.
   cost:25000000 money
   on tick:yield 420000 money
   req:1 xsix
@@ -219,7 +219,7 @@ Buildings
 
 *goform
   name:Siege social de Go Formation
-  desc:Forme des traders novices a la chaine.
+  desc:Le siège de Go Formation forme des traders novices à la chaîne. Produit 2,7 millions de Bitcoin par seconde.
   cost:190000000 money
   on tick:yield 2700000 money
   req:1 megaprinter
@@ -228,7 +228,7 @@ Buildings
 
 *datacenter
   name:Data Center
-  desc:Un entrepot climatise rempli de serveurs de minage.
+  desc:Un entrepôt climatisé rempli de serveurs de minage. Produit 17 millions de Bitcoin par seconde.
   cost:1400000000 money
   on tick:yield 17000000 money
   req:1 goform
@@ -237,7 +237,7 @@ Buildings
 
 *nuclear
   name:Centrale Nucleaire
-  desc:De l'energie illimitee pour des rigs illimites. Que pourrait-il mal se passer?
+  desc:De l'énergie illimitée pour des rigs illimités. Que pourrait-il mal se passer ? Produit 110 millions de Bitcoin par seconde.
   cost:10000000000 money
   on tick:yield 110000000 money
   req:1 datacenter
@@ -246,7 +246,7 @@ Buildings
 
 *gigaprinter
   name:Giga Carlos
-  desc:Carlos fusionne avec une machine et devient un mineur cyborg.
+  desc:Carlos fusionne avec une machine et devient un mineur cyborg. Produit 700 millions de Bitcoin par seconde. Reçoit les bonus de Sandrine.
   cost:75000000000 money
   on tick:yield 700000000 money
   req:1 nuclear
@@ -255,7 +255,7 @@ Buildings
 
 *satellite
   name:Satellite Minier
-  desc:Un satellite en orbite qui mine sans jamais surchauffer.
+  desc:Un satellite en orbite qui mine sans jamais surchauffer. Produit 4,5 milliards de Bitcoin par seconde.
   cost:550000000000 money
   on tick:yield 4500000000 money
   req:1 gigaprinter
@@ -264,7 +264,7 @@ Buildings
 
 *moonbase
   name:Base Lunaire de Moon
-  desc:Moon a installe une base sur la Lune. Le BTC lunaire est le meilleur.
+  desc:Moon a installé une base sur la Lune : le BTC lunaire est le meilleur. Produit 30 milliards de Bitcoin par seconde.
   cost:4000000000000 money
   on tick:yield 30000000000 money
   req:1 satellite
@@ -273,7 +273,7 @@ Buildings
 
 *quantum
   name:Ordinateur Quantique
-  desc:Il mine dans toutes les realites a la fois.
+  desc:Il mine dans toutes les réalités à la fois. Produit 200 milliards de Bitcoin par seconde.
   cost:30000000000000 money
   on tick:yield 200000000000 money
   req:1 moonbase
@@ -282,7 +282,7 @@ Buildings
 
 *satoshi
   name:Fantome de Satoshi
-  desc:Satoshi Nakamoto mine pour toi. Personne ne sait comment.
+  desc:Satoshi Nakamoto en personne mine pour toi. Personne ne sait comment. Produit 1 300 milliards de Bitcoin par seconde.
   cost:220000000000000 money
   on tick:yield 1300000000000 money
   req:1 quantum
@@ -292,279 +292,279 @@ Buildings
 Upgrades
 *clickupgrade1
   name:Souris en papier toilette
-  desc:Multiplie tes clics par 2.
+  desc:Une souris fragile, mais elle glisse bien. Effet : chaque clic rapporte 2 fois plus. Avec les améliorations précédentes, un clic vaut 2 Bitcoin.
   cost:400 money
   passive:multiply money yield of bitcoin by 2
 
 *clickupgrade2
   name:Souris en bois
-  desc:Multiplie tes clics par 2.
+  desc:Solide et rustique. Effet : chaque clic rapporte 2 fois plus. Avec les améliorations précédentes, un clic vaut 4 Bitcoin.
   cost:4000 money
   passive:multiply money yield of bitcoin by 2
 
 *clickupgrade3
   name:Souris en pierre
-  desc:Multiplie tes clics par 2.
+  desc:Lourde, mais efficace. Effet : chaque clic rapporte 2 fois plus. Avec les améliorations précédentes, un clic vaut 8 Bitcoin.
   cost:40000 money
   passive:multiply money yield of bitcoin by 2
 
 *clickupgrade4
   name:Souris en Carbone
-  desc:Multiplie tes clics par 3.
+  desc:Légère et ultra résistante. Effet : chaque clic rapporte 3 fois plus. Avec les améliorations précédentes, un clic vaut 24 Bitcoin.
   cost:400000 money
   passive:multiply money yield of bitcoin by 3
 
 *clickupgrade5
   name:Souris en Cube
-  desc:Multiplie tes clics par 3.
+  desc:Un cube parfait pour un clic parfait. Effet : chaque clic rapporte 3 fois plus. Avec les améliorations précédentes, un clic vaut 72 Bitcoin.
   cost:4000000 money
   passive:multiply money yield of bitcoin by 3
 
 *clickupgrade6
   name:Souris en Toilettes de Migwel
-  desc:Multiplie tes clics par 3.
+  desc:Ne demande pas où elle a traîné. Effet : chaque clic rapporte 3 fois plus. Avec les améliorations précédentes, un clic vaut 216 Bitcoin.
   cost:40000000 money
   passive:multiply money yield of bitcoin by 3
 
 *clickupgrade7
   name:Souris Quantique
-  desc:Multiplie tes clics par 5.
+  desc:Elle clique avant même que tu appuies. Effet : chaque clic rapporte 5 fois plus. Avec les améliorations précédentes, un clic vaut 1080 Bitcoin.
   cost:400000000 money
   passive:multiply money yield of bitcoin by 5
 
 *clickupgrade8
   name:Souris de Satoshi
-  desc:Multiplie tes clics par 5.
+  desc:La souris du créateur du Bitcoin. Effet : chaque clic rapporte 5 fois plus. Avec les améliorations précédentes, un clic vaut 5400 Bitcoin.
   cost:4000000000 money
   passive:multiply money yield of bitcoin by 5
 
 *printerup1
   name:Tenue de Trader
-  desc:Double la production de Carlos.
+  desc:Un costume trois pièces et Carlos se prend pour Wall Street. Effet : la production de Carlos est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:200 money
   passive:multiply money yield of printer by 2
   req:5 printer
 
 *printerup2
   name:Cravate en Soie
-  desc:Triple la production de Carlos.
+  desc:La touche de classe qui fait peur aux marchés. Effet : la production de Carlos est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:2000 money
   passive:multiply money yield of printer by 3
   req:25 printer
 
 *epicprinterup1
   name:Buse en Cron
-  desc:Double la production de Imprimante 3D.
+  desc:Une buse renforcée pour imprimer plus vite. Effet : la production de les Imprimantes 3D est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:1500 money
   passive:multiply money yield of epicprinter by 2
   req:5 epicprinter
 
 *epicprinterup2
   name:Filament Premium
-  desc:Triple la production de Imprimante 3D.
+  desc:Du filament de qualité, des bitcoins sans défaut. Effet : la production de les Imprimantes 3D est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:15000 money
   passive:multiply money yield of epicprinter by 3
   req:25 epicprinter
 
 *pcmigup1
   name:RTX 4060
-  desc:Double la production de PC de Migwel.
+  desc:Migwel change enfin sa carte graphique. Effet : la production de les PC de Migwel est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:11000 money
   passive:multiply money yield of pcmig by 2
   req:5 pcmig
 
 *pcmigup2
   name:RTX 4090
-  desc:Triple la production de PC de Migwel.
+  desc:La carte ultime : le ventilateur décolle. Effet : la production de les PC de Migwel est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:110000 money
   passive:multiply money yield of pcmig by 3
   req:25 pcmig
 
 *garageup1
   name:Ventilateur Industriel
-  desc:Double la production de Garage.
+  desc:Les PC arrêtent enfin de surchauffer. Effet : la production de les Garages est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:80000 money
   passive:multiply money yield of garage by 2
   req:5 garage
 
 *garageup2
   name:Climatisation du Garage
-  desc:Triple la production de Garage.
+  desc:Un garage glacé, des PC heureux. Effet : la production de les Garages est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:800000 money
   passive:multiply money yield of garage by 3
   req:25 garage
 
 *superprinterup1
   name:Energie Monster
-  desc:Double la production de Super Carlos.
+  desc:Carlos en boit trois par jour. Effet : la production de les Super Carlos est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:600000 money
   passive:multiply money yield of superprinter by 2
   req:5 superprinter
 
 *superprinterup2
   name:Triple Espresso
-  desc:Triple la production de Super Carlos.
+  desc:On ne dort plus, on mine. Effet : la production de les Super Carlos est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:6000000 money
   passive:multiply money yield of superprinter by 3
   req:25 superprinter
 
 *gpufarmup1
   name:Refroidissement Liquide
-  desc:Double la production de Ferme de GPU.
+  desc:Des tuyaux partout : les GPU restent au frais. Effet : la production de les Fermes de GPU est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:4500000 money
   passive:multiply money yield of gpufarm by 2
   req:5 gpufarm
 
 *gpufarmup2
   name:Overclocking Extreme
-  desc:Triple la production de Ferme de GPU.
+  desc:On pousse les cartes à fond, quitte à les faire fumer. Effet : la production de les Fermes de GPU est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:45000000 money
   passive:multiply money yield of gpufarm by 3
   req:25 gpufarm
 
 *xsixup1
   name:Pack Cron2TAb
-  desc:Double la production de BMW X6 de Carlos.
+  desc:Des options Cron2TAb pour plus de puissance. Effet : la production de les BMW X6 est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:33000000 money
   passive:multiply money yield of xsix by 2
   req:5 xsix
 
 *xsixup2
   name:Turbo Cron
-  desc:Triple la production de BMW X6 de Carlos.
+  desc:Un turbo pour livrer le BTC encore plus vite. Effet : la production de les BMW X6 est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:330000000 money
   passive:multiply money yield of xsix by 3
   req:25 xsix
 
 *megaprinterup1
   name:Bras bioniques
-  desc:Double la production de Mega Carlos.
+  desc:Des bras plus rapides que les anciens. Effet : la production de les Mega Carlos est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:250000000 money
   passive:multiply money yield of megaprinter by 2
   req:5 megaprinter
 
 *megaprinterup2
   name:Bras supplementaires
-  desc:Triple la production de Mega Carlos.
+  desc:Deux bras de plus. Pourquoi pas. Effet : la production de les Mega Carlos est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:2500000000 money
   passive:multiply money yield of megaprinter by 3
   req:25 megaprinter
 
 *goformup1
   name:Formateur Pro
-  desc:Double la production de Siege social de Go Formation.
+  desc:Un vrai formateur (presque) diplômé. Effet : la production de Go Formation est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:1900000000 money
   passive:multiply money yield of goform by 2
   req:5 goform
 
 *goformup2
   name:Webinaire Gratuit
-  desc:Triple la production de Siege social de Go Formation.
+  desc:Gratuit... jusqu'à la page de paiement. Effet : la production de Go Formation est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:19000000000 money
   passive:multiply money yield of goform by 3
   req:25 goform
 
 *datacenterup1
   name:Serveurs Redondants
-  desc:Double la production de Data Center.
+  desc:Si un serveur tombe, un autre prend le relais. Effet : la production de les Data Centers est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:14000000000 money
   passive:multiply money yield of datacenter by 2
   req:5 datacenter
 
 *datacenterup2
   name:Fibre Optique Dediee
-  desc:Triple la production de Data Center.
+  desc:Une connexion ultra rapide jusqu'au Data Center. Effet : la production de les Data Centers est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:140000000000 money
   passive:multiply money yield of datacenter by 3
   req:25 datacenter
 
 *nuclearup1
   name:Barres d'Uranium
-  desc:Double la production de Centrale Nucleaire.
+  desc:Du combustible neuf pour plus d'énergie. Effet : la production de les Centrales Nucléaires est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:100000000000 money
   passive:multiply money yield of nuclear by 2
   req:5 nuclear
 
 *nuclearup2
   name:Reacteur de Generation IV
-  desc:Triple la production de Centrale Nucleaire.
+  desc:Plus sûr, plus puissant, plus cher. Effet : la production de les Centrales Nucléaires est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:1000000000000 money
   passive:multiply money yield of nuclear by 3
   req:25 nuclear
 
 *gigaprinterup1
   name:Fusion avec la Blockchain
-  desc:Double la production de Giga Carlos.
+  desc:Giga Carlos se branche directement sur la chaîne. Effet : la production de les Giga Carlos est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:750000000000 money
   passive:multiply money yield of gigaprinter by 2
   req:5 gigaprinter
 
 *gigaprinterup2
   name:Conscience Distribuee
-  desc:Triple la production de Giga Carlos.
+  desc:Carlos pense sur mille machines à la fois. Effet : la production de les Giga Carlos est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:7500000000000 money
   passive:multiply money yield of gigaprinter by 3
   req:25 gigaprinter
 
 *satelliteup1
   name:Panneaux Solaires
-  desc:Double la production de Satellite Minier.
+  desc:De l'énergie gratuite en orbite. Effet : la production de les Satellites est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:5500000000000 money
   passive:multiply money yield of satellite by 2
   req:5 satellite
 
 *satelliteup2
   name:Antenne Haut Debit
-  desc:Triple la production de Satellite Minier.
+  desc:Le satellite envoie ses résultats plus vite. Effet : la production de les Satellites est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:55000000000000 money
   passive:multiply money yield of satellite by 3
   req:25 satellite
 
 *moonbaseup1
   name:Dome Pressurise
-  desc:Double la production de Base Lunaire de Moon.
+  desc:Moon travaille enfin sans combinaison. Effet : la production de les Bases Lunaires est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:40000000000000 money
   passive:multiply money yield of moonbase by 2
   req:5 moonbase
 
 *moonbaseup2
   name:Helium-3
-  desc:Triple la production de Base Lunaire de Moon.
+  desc:Le carburant lunaire qui dope toute la base. Effet : la production de les Bases Lunaires est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:400000000000000 money
   passive:multiply money yield of moonbase by 3
   req:25 moonbase
 
 *quantumup1
   name:Qubits Stables
-  desc:Double la production de Ordinateur Quantique.
+  desc:Les qubits arrêtent de s'effondrer. Effet : la production de les Ordinateurs Quantiques est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:300000000000000 money
   passive:multiply money yield of quantum by 2
   req:5 quantum
 
 *quantumup2
   name:Superposition
-  desc:Triple la production de Ordinateur Quantique.
+  desc:Il mine et ne mine pas en même temps : résultat, il mine plus. Effet : la production de les Ordinateurs Quantiques est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:3000000000000000 money
   passive:multiply money yield of quantum by 3
   req:25 quantum
 
 *satoshiup1
   name:Cle Privee Retrouvee
-  desc:Double la production de Fantome de Satoshi.
+  desc:Satoshi remet la main sur ses premiers portefeuilles. Effet : la production de Satoshi est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:2200000000000000 money
   passive:multiply money yield of satoshi by 2
   req:5 satoshi
 
 *satoshiup2
   name:Livre Blanc Original
-  desc:Triple la production de Fantome de Satoshi.
+  desc:Le texte fondateur redonne du sens à tout le réseau. Effet : la production de Satoshi est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:22000000000000000 money
   passive:multiply money yield of satoshi by 3
   req:25 satoshi
 
 *sandrine
   name:Sandrine
-  desc:Sandrine pousse tous les Carlos a travailler plus. Augmente leurs revenus de 50%.
+  desc:Sandrine, la RH, motive toute l'équipe. Effet : la production de tous les Carlos (Carlos, Super, Mega et Giga) est multipliée par 1,5. Se débloque avec 10 Carlos.
   cost:2500 money
   passive:multiply money yield of printer by 1.5
   passive:multiply money yield of superprinter by 1.5
@@ -574,7 +574,7 @@ Upgrades
 
 *ursaf
   name:Taupe chez l'URSSAF
-  desc:Sandrine reduit tes impots, abaissant le cout de tous les batiments de 10%.
+  desc:Une taupe infiltrée au fisc obtient des remises sur tout. Effet : le prix de tous les bâtiments baisse de 10 %. Se débloque avec le siège de Go Formation.
   cost:250000000 money
   req:1 goform
   passive:multiply cost of printer by 0.9
@@ -597,90 +597,90 @@ Upgrades
 Achievements
 *moneyach
   name:Nouveau Riche
-  desc:Gagner 100 bitcoins
+  desc:Gagner 100 Bitcoin au total, depuis le début de la partie. (Succès honorifique : aucun bonus, juste la gloire.)
   req:100 money:earned
 
 *tradernovice
   name:Trader Novice
-  desc:Gagner 10k bitcoins
+  desc:Gagner 10 000 Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:10000 money:earned
 
 *equipecarlos
   name:Equipe de Carlos
-  desc:Avoir 25 Carlos
+  desc:Posséder 25 Carlos en même temps. (Succès honorifique : aucun bonus, juste la gloire.)
   req:25 printer
 
 *traderamateur
   name:Trader Amateur
-  desc:Gagner 500k bitcoins
+  desc:Gagner 500 000 Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:500000 money:earned
 
 *traderpro
   name:Trader Pro
-  desc:Gagner 1M de Bitcoins
+  desc:Gagner 1 million de Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1000000 money:earned
 
 *carvroumvroum
   name:X6 Vroum Vroum
-  desc:Acheter le BMW X6 de Carlos
+  desc:Acheter le BMW X6 de Carlos. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 xsix
 
 *armeecarlos
   name:Armee de Carlos
-  desc:Avoir 100 Carlos
+  desc:Posséder 100 Carlos en même temps. (Succès honorifique : aucun bonus, juste la gloire.)
   req:100 printer
 
 *formationgo
   name:GO FORMATION
-  desc:Acheter le siege social de Go Formation.
+  desc:Acheter le siège social de Go Formation. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 goform
 
 *traderexpert
   name:Expert Trader
-  desc:Gagner 500M de BTC!
+  desc:Gagner 500 millions de Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:500000000 money:earned
 
 *cloudengineer
   name:Ingenieur Cloud
-  desc:Acheter un Data Center
+  desc:Acheter un Data Center. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 datacenter
 
 *nopanic
   name:Pas de fuite, promis
-  desc:Acheter une Centrale Nucleaire
+  desc:Acheter une Centrale Nucléaire. Pas de panique, ça ne fuit presque pas. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 nuclear
 
 *tradecron
   name:Cron Trader
-  desc:Gagner 5000M de BTC!
+  desc:Gagner 5 milliards de Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:5000000000 money:earned
 
 *dansespace
   name:Dans l'espace
-  desc:Mettre un Satellite en orbite
+  desc:Mettre un Satellite Minier en orbite. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 satellite
 
 *baleine
   name:Baleine
-  desc:Gagner 100 milliards de BTC!
+  desc:Gagner 100 milliards de Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:100000000000 money:earned
 
 *petitpas
   name:Un petit pas pour Moon
-  desc:Construire la Base Lunaire
+  desc:Construire la Base Lunaire de Moon. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 moonbase
 
 *schrodinger
   name:Chat de Schrodinger
-  desc:Acheter un Ordinateur Quantique
+  desc:Acheter un Ordinateur Quantique. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 quantum
 
 *mythe
   name:Le Mythe devient Realite
-  desc:Convaincre le Fantome de Satoshi
+  desc:Convaincre le Fantôme de Satoshi de rejoindre ton équipe. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 satoshi
 
 *tradelegende
   name:Legende du Trading
-  desc:Gagner 100 000 milliards de BTC!
+  desc:Gagner 100 000 milliards de Bitcoin au total. (Succès honorifique : aucun bonus, juste la gloire.)
   req:100000000000000 money:earned
