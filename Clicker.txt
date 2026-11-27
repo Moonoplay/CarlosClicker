@@ -479,14 +479,14 @@ Upgrades
   req:25 datacenter
 
 *nuclearup1
-  name:Barres d'Uranium
+  name:Barres de Cron
   desc:Du combustible neuf pour plus d'énergie. Effet : la production de les Centrales Nucléaires est multipliée par 2. Se débloque à partir de 5 exemplaires.
   cost:100000000000 money
   passive:multiply money yield of nuclear by 2
   req:5 nuclear
 
 *nuclearup2
-  name:Reacteur de Generation IV
+  name:Reacteur confectionné par la CarlosCorp
   desc:Plus sûr, plus puissant, plus cher. Effet : la production de les Centrales Nucléaires est multipliée par 3. Se débloque à partir de 25 exemplaires.
   cost:1000000000000 money
   passive:multiply money yield of nuclear by 3
