@@ -8,7 +8,7 @@ Layout
 
 Settings
   background:https://static.vecteezy.com/ti/vecteur-libre/p1/9879938-pixel-art-or-et-minerais-recevant-mine-avec-chariot-fond-8bit-vectoriel.jpg
-  stylesheets:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/styles.css
+  stylesheet:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/styles.css
 
 Resources
 *money
@@ -19,7 +19,7 @@ Resources
 Buttons
 *bitcoin
   name:Bitcoin
-  desc:Appuie sur ce bouton pour miner du BTC 
+  desc:Appuie sur ce bouton pour miner du BTC
   on click:yield 1 money
   class:bigButton
   icon:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/output-onlinepngtools.png
@@ -90,18 +90,28 @@ Buildings
   tag:person
 
 *ursaf
-  name: Taupe chez l'URSSAF
-  desc: Sandrine réduit tes impôts, abaissant le coût des bâtiments de 10%.
-  cost: 50000000 money
-  passive: reduce cost of buildings by 10%
-  tag: ursaf
-
+  name:Taupe chez l'URSSAF
+  desc:Sandrine réduit tes impôts, abaissant le coût des bâtiments de 10%.
+  cost:50000000 money
+  passive:multiply cost of printer by 0.9
+  passive:multiply cost of epicprinter by 0.9
+  passive:multiply cost of pcmig by 0.9
+  passive:multiply cost of garage by 0.9
+  passive:multiply cost of xsix by 0.9
+  passive:multiply cost of goform by 0.9
+  passive:multiply cost of superprinter by 0.9
+  passive:multiply cost of megaprinter by 0.9
+  passive:multiply cost of gigaprinter by 0.9
+  tag:ursaf
 
 *sandrine
   name:Sandrine
   desc:Sandrine pousse Carlos a travailler plus. Augmente ses revenus de 10%.
   cost:200 money
-  passive:multiply money yield of printer superprinter megaprinter gigaprinter by 1.1
+  passive:multiply money yield of printer by 1.1
+  passive:multiply money yield of superprinter by 1.1
+  passive:multiply money yield of megaprinter by 1.1
+  passive:multiply money yield of gigaprinter by 1.1
   tag:person
 
 Upgrades
