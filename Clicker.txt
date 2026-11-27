@@ -8,7 +8,108 @@ Layout
 
 Settings
   background:https://static.vecteezy.com/ti/vecteur-libre/p1/9879938-pixel-art-or-et-minerais-recevant-mine-avec-chariot-fond-8bit-vectoriel.jpg
-  stylesheet:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/styles.css
+
+CSS
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+body
+{
+font-family:'VT323','Courier New',monospace;
+font-size:19px;
+}
+#game
+{
+font-family:'VT323','Courier New',monospace;
+font-size:19px;
+text-shadow:2px 2px 0 rgba(0,0,0,0.7);
+}
+.box-header
+{
+color:#ffd24a;
+font-size:26px;
+letter-spacing:2px;
+text-transform:uppercase;
+text-shadow:3px 3px 0 #5a2d0c,0 0 10px rgba(255,190,40,0.6);
+}
+.bigButton
+{
+filter:drop-shadow(0 0 14px rgba(255,170,0,0.8));
+transition:transform 0.08s ease;
+cursor:pointer;
+}
+.bigButton:hover
+{
+transform:scale(1.06) rotate(-2deg);
+filter:drop-shadow(0 0 26px rgba(255,210,74,1));
+}
+.bigButton:active
+{
+transform:scale(0.93);
+}
+.thing
+{
+background:linear-gradient(180deg,#8b5a2b 0%,#5e3a18 100%);
+color:#ffe9a8;
+border:3px solid #2b1608;
+border-radius:4px;
+box-shadow:inset 0 2px 0 rgba(255,255,255,0.2),0 3px 0 rgba(0,0,0,0.5);
+padding:3px 10px;
+margin:3px;
+cursor:pointer;
+}
+.thing:hover,.thing.lit
+{
+background:linear-gradient(180deg,#d9a441 0%,#a8701f 100%);
+color:#2b1608;
+text-shadow:none;
+}
+.thing.cantAfford
+{
+opacity:0.6;
+}
+.thing-text,.thing-costs
+{
+font-weight:normal;
+}
+.upgrade
+{
+background:linear-gradient(180deg,#6c3fa0 0%,#43236b 100%);
+border-color:#20103a;
+color:#f3e1ff;
+}
+.upgrade:hover,.upgrade.lit
+{
+background:linear-gradient(180deg,#b57cf0 0%,#7b45b8 100%);
+color:#ffffff;
+}
+.achiev
+{
+background:linear-gradient(180deg,#3d5a73 0%,#25384a 100%);
+border-color:#101c26;
+}
+.achiev.owned,.upgrade.owned
+{
+background:linear-gradient(180deg,#f0c34a 0%,#b88a1a 100%);
+color:#2b1608;
+text-shadow:none;
+}
+.cCarlos,.cSuperCarlos,.cMegaCarlos,.cGigaCarlos,.cSandrine
+{
+border-left:8px solid #4caf50;
+}
+.cEpicPrinter,.cPcMig,.cGarage
+{
+border-left:8px solid #29b6f6;
+}
+.cXSix,.cGoForm,.cUrssaf
+{
+border-left:8px solid #ff7043;
+}
+.tooltip
+{
+background:rgba(20,12,6,0.95);
+border:2px solid #ffd24a;
+color:#ffe9a8;
+}
 
 Resources
 *money
@@ -27,6 +128,7 @@ Buttons
 Buildings
 *printer
   name:Carlos
+  class:cCarlos
   desc:Carlos mine des Bitcoins pour vous.
   cost:50 money
   on tick:yield 2 money
@@ -34,6 +136,7 @@ Buildings
 
 *epicprinter
   name:Imprimante 3D
+  class:cEpicPrinter
   desc:Developpee par Carlos, elle imprime des bitcoins physiques!
   cost:500 money
   on tick:yield 15 money
@@ -42,6 +145,7 @@ Buildings
 
 *pcmig
   name:PC de Migwel
+  class:cPcMig
   desc:Migwel prete son PC avec une GTX 1060 Ti pour miner en masse!
   cost:5000 money
   on tick:yield 150 money
@@ -49,6 +153,7 @@ Buildings
 
 *garage
   name:Garage
+  class:cGarage
   desc:Un garage rempli de PC minant du Bitcoin.
   cost:100000 money
   on tick:yield 2000 money
@@ -56,6 +161,7 @@ Buildings
 
 *xsix
   name:BMW X6 de Carlos
+  class:cXSix
   desc:X6 pour faire des go fast de BTC a haut risque. Te donne 15 000 BTC par seconde
   cost:1000000 money
   on tick:yield 15000 money
@@ -63,6 +169,7 @@ Buildings
 
 *goform
   name:Siege social de Go Formation
+  class:cGoForm
   desc:Forme des traders novices. Te donne 150 000 BTC par seconde
   cost:20000000 money
   on tick:yield 150000 money
@@ -70,6 +177,7 @@ Buildings
 
 *superprinter
   name:Super Carlos
+  class:cSuperCarlos
   desc:Carlos a bu un Red Bull, il double sa productivite!
   cost:500000 money
   on tick:yield 2500 money
@@ -77,6 +185,7 @@ Buildings
 
 *megaprinter
   name:Mega Carlos
+  class:cMegaCarlos
   desc:Carlos a clone ses bras pour miner plus vite!
   cost:2000000 money
   on tick:yield 15000 money
@@ -84,6 +193,7 @@ Buildings
 
 *gigaprinter
   name:Giga Carlos
+  class:cGigaCarlos
   desc:Carlos fusionne avec une machine et devient un mineur cyborg.
   cost:50000000 money
   on tick:yield 300000 money
@@ -91,6 +201,7 @@ Buildings
 
 *ursaf
   name:Taupe chez l'URSSAF
+  class:cUrssaf
   desc:Sandrine réduit tes impôts, abaissant le coût des bâtiments de 10%.
   cost:50000000 money
   passive:multiply cost of printer by 0.9
@@ -106,6 +217,7 @@ Buildings
 
 *sandrine
   name:Sandrine
+  class:cSandrine
   desc:Sandrine pousse Carlos a travailler plus. Augmente ses revenus de 10%.
   cost:200 money
   passive:multiply money yield of printer by 1.1
