@@ -656,7 +656,7 @@ Achievements
   req:5000000000 money:earned
 
 *dansespace
-  name:Dans l'espace
+  name:Bitcoin Spatials
   desc:Mettre un Satellite Minier en orbite. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 satellite
 
@@ -666,7 +666,7 @@ Achievements
   req:100000000000 money:earned
 
 *petitpas
-  name:Un petit pas pour Moon
+  name:Un petit pas pour Carlos un grand pour le Bitcoin
   desc:Construire la Base Lunaire de Moon. (Succès honorifique : aucun bonus, juste la gloire.)
   req:1 moonbase
 
