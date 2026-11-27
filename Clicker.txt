@@ -84,17 +84,25 @@ border-color:#4a7aa0;
 background:rgba(80,60,10,0.9);
 border-color:#ffd24a;
 }
-.cCarlos,.cSuperCarlos,.cMegaCarlos,.cGigaCarlos,.cSandrine
+.cCarlos,.cSuperCarlos,.cMegaCarlos,.cGigaCarlos
 {
 border-left:6px solid #4caf50;
 }
-.cEpicPrinter,.cPcMig,.cGarage
+.cEpicPrinter,.cPcMig,.cGarage,.cGpuFarm,.cDataCenter
 {
 border-left:6px solid #29b6f6;
 }
-.cXSix,.cGoForm,.cUrssaf
+.cXSix,.cGoForm,.cNuclear,.cSatellite
 {
 border-left:6px solid #ff7043;
+}
+.cMoonBase,.cQuantum
+{
+border-left:6px solid #b388ff;
+}
+.cSatoshi
+{
+border-left:6px solid #ffd24a;
 }
 .bigButton,.thing.bigButton,.bigButton:hover,.thing.bigButton:hover
 {
@@ -136,199 +144,455 @@ Buttons
   class:bigButton
   icon:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/output-onlinepngtools.png
 
+
 Buildings
 *printer
   name:Carlos
-  class:cCarlos
   desc:Carlos mine des Bitcoins pour vous.
-  cost:50 money
-  on tick:yield 2 money
+  cost:20 money
+  on tick:yield 1 money
   tag:person
+  class:cCarlos
 
 *epicprinter
   name:Imprimante 3D
-  class:cEpicPrinter
   desc:Developpee par Carlos, elle imprime des bitcoins physiques!
-  cost:500 money
-  on tick:yield 15 money
+  cost:150 money
+  on tick:yield 6 money
   req:3 printer
   tag:build
+  class:cEpicPrinter
 
 *pcmig
   name:PC de Migwel
-  class:cPcMig
   desc:Migwel prete son PC avec une GTX 1060 Ti pour miner en masse!
-  cost:5000 money
-  on tick:yield 150 money
+  cost:1100 money
+  on tick:yield 40 money
+  req:1 epicprinter
   tag:buildPC
+  class:cPcMig
 
 *garage
   name:Garage
-  class:cGarage
   desc:Un garage rempli de PC minant du Bitcoin.
-  cost:100000 money
-  on tick:yield 2000 money
+  cost:8000 money
+  on tick:yield 250 money
+  req:1 pcmig
   tag:garage
-
-*xsix
-  name:BMW X6 de Carlos
-  class:cXSix
-  desc:X6 pour faire des go fast de BTC a haut risque. Te donne 15 000 BTC par seconde
-  cost:1000000 money
-  on tick:yield 15000 money
-  tag:car
-
-*goform
-  name:Siege social de Go Formation
-  class:cGoForm
-  desc:Forme des traders novices. Te donne 150 000 BTC par seconde
-  cost:20000000 money
-  on tick:yield 150000 money
-  tag:format
+  class:cGarage
 
 *superprinter
   name:Super Carlos
-  class:cSuperCarlos
   desc:Carlos a bu un Red Bull, il double sa productivite!
-  cost:500000 money
-  on tick:yield 2500 money
+  cost:60000 money
+  on tick:yield 1600 money
+  req:1 garage
   tag:person
+  class:cSuperCarlos
+
+*gpufarm
+  name:Ferme de GPU
+  desc:Des centaines de cartes graphiques ronronnent dans la cave.
+  cost:450000 money
+  on tick:yield 10000 money
+  req:1 superprinter
+  tag:build
+  class:cGpuFarm
+
+*xsix
+  name:BMW X6 de Carlos
+  desc:X6 pour faire des go fast de BTC a haut risque.
+  cost:3300000 money
+  on tick:yield 65000 money
+  req:1 gpufarm
+  tag:car
+  class:cXSix
 
 *megaprinter
   name:Mega Carlos
-  class:cMegaCarlos
   desc:Carlos a clone ses bras pour miner plus vite!
-  cost:2000000 money
-  on tick:yield 15000 money
+  cost:25000000 money
+  on tick:yield 420000 money
+  req:1 xsix
   tag:person
+  class:cMegaCarlos
+
+*goform
+  name:Siege social de Go Formation
+  desc:Forme des traders novices a la chaine.
+  cost:190000000 money
+  on tick:yield 2700000 money
+  req:1 megaprinter
+  tag:format
+  class:cGoForm
+
+*datacenter
+  name:Data Center
+  desc:Un entrepot climatise rempli de serveurs de minage.
+  cost:1400000000 money
+  on tick:yield 17000000 money
+  req:1 goform
+  tag:build
+  class:cDataCenter
+
+*nuclear
+  name:Centrale Nucleaire
+  desc:De l'energie illimitee pour des rigs illimites. Que pourrait-il mal se passer?
+  cost:10000000000 money
+  on tick:yield 110000000 money
+  req:1 datacenter
+  tag:energy
+  class:cNuclear
 
 *gigaprinter
   name:Giga Carlos
-  class:cGigaCarlos
   desc:Carlos fusionne avec une machine et devient un mineur cyborg.
-  cost:50000000 money
-  on tick:yield 300000 money
+  cost:75000000000 money
+  on tick:yield 700000000 money
+  req:1 nuclear
   tag:person
+  class:cGigaCarlos
 
-*ursaf
-  name:Taupe chez l'URSSAF
-  class:cUrssaf
-  desc:Sandrine réduit tes impôts, abaissant le coût des bâtiments de 10%.
-  cost:50000000 money
-  passive:multiply cost of printer by 0.9
-  passive:multiply cost of epicprinter by 0.9
-  passive:multiply cost of pcmig by 0.9
-  passive:multiply cost of garage by 0.9
-  passive:multiply cost of xsix by 0.9
-  passive:multiply cost of goform by 0.9
-  passive:multiply cost of superprinter by 0.9
-  passive:multiply cost of megaprinter by 0.9
-  passive:multiply cost of gigaprinter by 0.9
-  tag:ursaf
+*satellite
+  name:Satellite Minier
+  desc:Un satellite en orbite qui mine sans jamais surchauffer.
+  cost:550000000000 money
+  on tick:yield 4500000000 money
+  req:1 gigaprinter
+  tag:space
+  class:cSatellite
 
-*sandrine
-  name:Sandrine
-  class:cSandrine
-  desc:Sandrine pousse Carlos a travailler plus. Augmente ses revenus de 10%.
-  cost:200 money
-  passive:multiply money yield of printer by 1.1
-  passive:multiply money yield of superprinter by 1.1
-  passive:multiply money yield of megaprinter by 1.1
-  passive:multiply money yield of gigaprinter by 1.1
-  tag:person
+*moonbase
+  name:Base Lunaire de Moon
+  desc:Moon a installe une base sur la Lune. Le BTC lunaire est le meilleur.
+  cost:4000000000000 money
+  on tick:yield 30000000000 money
+  req:1 satellite
+  tag:space
+  class:cMoonBase
+
+*quantum
+  name:Ordinateur Quantique
+  desc:Il mine dans toutes les realites a la fois.
+  cost:30000000000000 money
+  on tick:yield 200000000000 money
+  req:1 moonbase
+  tag:build
+  class:cQuantum
+
+*satoshi
+  name:Fantome de Satoshi
+  desc:Satoshi Nakamoto mine pour toi. Personne ne sait comment.
+  cost:220000000000000 money
+  on tick:yield 1300000000000 money
+  req:1 quantum
+  tag:legend
+  class:cSatoshi
 
 Upgrades
-*printupgrade
-  name:Tenue de Trader
-  desc:Augmente la vitesse de minage de Carlos de 25%.
-  cost:1000 money
-  passive:multiply money yield of printer by 1.25
-  req:2 printer
-
-*epicprintupgrade
-  name:Buse en Cron
-  desc:Double la vitesse d'impression des imprimantes 3D.
-  cost:10000 money
-  passive:multiply money yield of epicprinter by 2
-  req:3 epicprinter
-
-*pcmigupgrade
-  name:RTX 4060
-  desc:Augmente la puissance des PC de Migwel par 3.
-  cost:150000 money
-  passive:multiply money yield of pcmig by 3
-  req:3 pcmig
-
-*xsixupgrade
-  name:Pack Cron2TAb
-  desc:Double les revenus du X6.
-  cost:20000000 money
-  passive:multiply money yield of xsix by 2
-  req:2 xsix
-
-*goformupgrade
-  name:Formateur Pro
-  desc:Augmente les benefices de Go Formation de 40%.
-  cost:50000000 money
-  passive:multiply money yield of goform by 1.4
-  req:1 goform
-
-*superprintupgrade
-  name:Energie Monster
-  desc:Super Carlos minent 2x plus vite!
-  cost:2000000 money
-  passive:multiply money yield of superprinter by 2
-  req:2 superprinter
-
-*megaprintupgrade
-  name:Bras bioniques
-  desc:Mega Carlos minent 3x plus vite!
-  cost:10000000 money
-  passive:multiply money yield of megaprinter by 3
-  req:2 megaprinter
-
-*gigaprintupgrade
-  name:Fusion avec la Blockchain
-  desc:Giga Carlos minent 4x plus vite!
-  cost:100000000 money
-  passive:multiply money yield of gigaprinter by 4
-  req:2 gigaprinter
-
 *clickupgrade1
   name:Souris en papier toilette
   desc:Multiplie tes clics par 2.
-  cost:5000 money
+  cost:400 money
   passive:multiply money yield of bitcoin by 2
 
 *clickupgrade2
   name:Souris en bois
-  desc:Multiplie tes clics par 3.
-  cost:50000 money
-  passive:multiply money yield of bitcoin by 3
+  desc:Multiplie tes clics par 2.
+  cost:4000 money
+  passive:multiply money yield of bitcoin by 2
 
 *clickupgrade3
   name:Souris en pierre
-  desc:Multiplie tes clics par 5.
-  cost:100000 money
-  passive:multiply money yield of bitcoin by 5
+  desc:Multiplie tes clics par 2.
+  cost:40000 money
+  passive:multiply money yield of bitcoin by 2
 
 *clickupgrade4
   name:Souris en Carbone
-  desc:Multiplie tes clics par 10.
-  cost:1000000 money
-  passive:multiply money yield of bitcoin by 10
+  desc:Multiplie tes clics par 3.
+  cost:400000 money
+  passive:multiply money yield of bitcoin by 3
 
 *clickupgrade5
   name:Souris en Cube
-  desc:Multiplie tes clics par 20.
-  cost:10000000 money
-  passive:multiply money yield of bitcoin by 20
+  desc:Multiplie tes clics par 3.
+  cost:4000000 money
+  passive:multiply money yield of bitcoin by 3
 
 *clickupgrade6
   name:Souris en Toilettes de Migwel
-  desc:Multiplie tes clics par 50.
-  cost:100000000 money
-  passive:multiply money yield of bitcoin by 50
+  desc:Multiplie tes clics par 3.
+  cost:40000000 money
+  passive:multiply money yield of bitcoin by 3
+
+*clickupgrade7
+  name:Souris Quantique
+  desc:Multiplie tes clics par 5.
+  cost:400000000 money
+  passive:multiply money yield of bitcoin by 5
+
+*clickupgrade8
+  name:Souris de Satoshi
+  desc:Multiplie tes clics par 5.
+  cost:4000000000 money
+  passive:multiply money yield of bitcoin by 5
+
+*printerup1
+  name:Tenue de Trader
+  desc:Double la production de Carlos.
+  cost:200 money
+  passive:multiply money yield of printer by 2
+  req:5 printer
+
+*printerup2
+  name:Cravate en Soie
+  desc:Triple la production de Carlos.
+  cost:2000 money
+  passive:multiply money yield of printer by 3
+  req:25 printer
+
+*epicprinterup1
+  name:Buse en Cron
+  desc:Double la production de Imprimante 3D.
+  cost:1500 money
+  passive:multiply money yield of epicprinter by 2
+  req:5 epicprinter
+
+*epicprinterup2
+  name:Filament Premium
+  desc:Triple la production de Imprimante 3D.
+  cost:15000 money
+  passive:multiply money yield of epicprinter by 3
+  req:25 epicprinter
+
+*pcmigup1
+  name:RTX 4060
+  desc:Double la production de PC de Migwel.
+  cost:11000 money
+  passive:multiply money yield of pcmig by 2
+  req:5 pcmig
+
+*pcmigup2
+  name:RTX 4090
+  desc:Triple la production de PC de Migwel.
+  cost:110000 money
+  passive:multiply money yield of pcmig by 3
+  req:25 pcmig
+
+*garageup1
+  name:Ventilateur Industriel
+  desc:Double la production de Garage.
+  cost:80000 money
+  passive:multiply money yield of garage by 2
+  req:5 garage
+
+*garageup2
+  name:Climatisation du Garage
+  desc:Triple la production de Garage.
+  cost:800000 money
+  passive:multiply money yield of garage by 3
+  req:25 garage
+
+*superprinterup1
+  name:Energie Monster
+  desc:Double la production de Super Carlos.
+  cost:600000 money
+  passive:multiply money yield of superprinter by 2
+  req:5 superprinter
+
+*superprinterup2
+  name:Triple Espresso
+  desc:Triple la production de Super Carlos.
+  cost:6000000 money
+  passive:multiply money yield of superprinter by 3
+  req:25 superprinter
+
+*gpufarmup1
+  name:Refroidissement Liquide
+  desc:Double la production de Ferme de GPU.
+  cost:4500000 money
+  passive:multiply money yield of gpufarm by 2
+  req:5 gpufarm
+
+*gpufarmup2
+  name:Overclocking Extreme
+  desc:Triple la production de Ferme de GPU.
+  cost:45000000 money
+  passive:multiply money yield of gpufarm by 3
+  req:25 gpufarm
+
+*xsixup1
+  name:Pack Cron2TAb
+  desc:Double la production de BMW X6 de Carlos.
+  cost:33000000 money
+  passive:multiply money yield of xsix by 2
+  req:5 xsix
+
+*xsixup2
+  name:Turbo Cron
+  desc:Triple la production de BMW X6 de Carlos.
+  cost:330000000 money
+  passive:multiply money yield of xsix by 3
+  req:25 xsix
+
+*megaprinterup1
+  name:Bras bioniques
+  desc:Double la production de Mega Carlos.
+  cost:250000000 money
+  passive:multiply money yield of megaprinter by 2
+  req:5 megaprinter
+
+*megaprinterup2
+  name:Bras supplementaires
+  desc:Triple la production de Mega Carlos.
+  cost:2500000000 money
+  passive:multiply money yield of megaprinter by 3
+  req:25 megaprinter
+
+*goformup1
+  name:Formateur Pro
+  desc:Double la production de Siege social de Go Formation.
+  cost:1900000000 money
+  passive:multiply money yield of goform by 2
+  req:5 goform
+
+*goformup2
+  name:Webinaire Gratuit
+  desc:Triple la production de Siege social de Go Formation.
+  cost:19000000000 money
+  passive:multiply money yield of goform by 3
+  req:25 goform
+
+*datacenterup1
+  name:Serveurs Redondants
+  desc:Double la production de Data Center.
+  cost:14000000000 money
+  passive:multiply money yield of datacenter by 2
+  req:5 datacenter
+
+*datacenterup2
+  name:Fibre Optique Dediee
+  desc:Triple la production de Data Center.
+  cost:140000000000 money
+  passive:multiply money yield of datacenter by 3
+  req:25 datacenter
+
+*nuclearup1
+  name:Barres d'Uranium
+  desc:Double la production de Centrale Nucleaire.
+  cost:100000000000 money
+  passive:multiply money yield of nuclear by 2
+  req:5 nuclear
+
+*nuclearup2
+  name:Reacteur de Generation IV
+  desc:Triple la production de Centrale Nucleaire.
+  cost:1000000000000 money
+  passive:multiply money yield of nuclear by 3
+  req:25 nuclear
+
+*gigaprinterup1
+  name:Fusion avec la Blockchain
+  desc:Double la production de Giga Carlos.
+  cost:750000000000 money
+  passive:multiply money yield of gigaprinter by 2
+  req:5 gigaprinter
+
+*gigaprinterup2
+  name:Conscience Distribuee
+  desc:Triple la production de Giga Carlos.
+  cost:7500000000000 money
+  passive:multiply money yield of gigaprinter by 3
+  req:25 gigaprinter
+
+*satelliteup1
+  name:Panneaux Solaires
+  desc:Double la production de Satellite Minier.
+  cost:5500000000000 money
+  passive:multiply money yield of satellite by 2
+  req:5 satellite
+
+*satelliteup2
+  name:Antenne Haut Debit
+  desc:Triple la production de Satellite Minier.
+  cost:55000000000000 money
+  passive:multiply money yield of satellite by 3
+  req:25 satellite
+
+*moonbaseup1
+  name:Dome Pressurise
+  desc:Double la production de Base Lunaire de Moon.
+  cost:40000000000000 money
+  passive:multiply money yield of moonbase by 2
+  req:5 moonbase
+
+*moonbaseup2
+  name:Helium-3
+  desc:Triple la production de Base Lunaire de Moon.
+  cost:400000000000000 money
+  passive:multiply money yield of moonbase by 3
+  req:25 moonbase
+
+*quantumup1
+  name:Qubits Stables
+  desc:Double la production de Ordinateur Quantique.
+  cost:300000000000000 money
+  passive:multiply money yield of quantum by 2
+  req:5 quantum
+
+*quantumup2
+  name:Superposition
+  desc:Triple la production de Ordinateur Quantique.
+  cost:3000000000000000 money
+  passive:multiply money yield of quantum by 3
+  req:25 quantum
+
+*satoshiup1
+  name:Cle Privee Retrouvee
+  desc:Double la production de Fantome de Satoshi.
+  cost:2200000000000000 money
+  passive:multiply money yield of satoshi by 2
+  req:5 satoshi
+
+*satoshiup2
+  name:Livre Blanc Original
+  desc:Triple la production de Fantome de Satoshi.
+  cost:22000000000000000 money
+  passive:multiply money yield of satoshi by 3
+  req:25 satoshi
+
+*sandrine
+  name:Sandrine
+  desc:Sandrine pousse tous les Carlos a travailler plus. Augmente leurs revenus de 50%.
+  cost:2500 money
+  passive:multiply money yield of printer by 1.5
+  passive:multiply money yield of superprinter by 1.5
+  passive:multiply money yield of megaprinter by 1.5
+  passive:multiply money yield of gigaprinter by 1.5
+  req:10 printer
+
+*ursaf
+  name:Taupe chez l'URSSAF
+  desc:Sandrine reduit tes impots, abaissant le cout de tous les batiments de 10%.
+  cost:250000000 money
+  req:1 goform
+  passive:multiply cost of printer by 0.9
+  passive:multiply cost of epicprinter by 0.9
+  passive:multiply cost of pcmig by 0.9
+  passive:multiply cost of garage by 0.9
+  passive:multiply cost of superprinter by 0.9
+  passive:multiply cost of gpufarm by 0.9
+  passive:multiply cost of xsix by 0.9
+  passive:multiply cost of megaprinter by 0.9
+  passive:multiply cost of goform by 0.9
+  passive:multiply cost of datacenter by 0.9
+  passive:multiply cost of nuclear by 0.9
+  passive:multiply cost of gigaprinter by 0.9
+  passive:multiply cost of satellite by 0.9
+  passive:multiply cost of moonbase by 0.9
+  passive:multiply cost of quantum by 0.9
+  passive:multiply cost of satoshi by 0.9
 
 Achievements
 *moneyach
@@ -341,10 +605,10 @@ Achievements
   desc:Gagner 10k bitcoins
   req:10000 money:earned
 
-*carvroumvroum
-  name:X6 Vroum Vroum
-  desc:Acheter le BMW X6 de Carlos
-  req:1 xsix
+*equipecarlos
+  name:Equipe de Carlos
+  desc:Avoir 25 Carlos
+  req:25 printer
 
 *traderamateur
   name:Trader Amateur
@@ -356,17 +620,67 @@ Achievements
   desc:Gagner 1M de Bitcoins
   req:1000000 money:earned
 
-*traderexpert
-  name:Expert Trader
-  desc:Gagner 500M de BTC!
-  req:500000000 money:earned
+*carvroumvroum
+  name:X6 Vroum Vroum
+  desc:Acheter le BMW X6 de Carlos
+  req:1 xsix
+
+*armeecarlos
+  name:Armee de Carlos
+  desc:Avoir 100 Carlos
+  req:100 printer
 
 *formationgo
   name:GO FORMATION
   desc:Acheter le siege social de Go Formation.
   req:1 goform
 
+*traderexpert
+  name:Expert Trader
+  desc:Gagner 500M de BTC!
+  req:500000000 money:earned
+
+*cloudengineer
+  name:Ingenieur Cloud
+  desc:Acheter un Data Center
+  req:1 datacenter
+
+*nopanic
+  name:Pas de fuite, promis
+  desc:Acheter une Centrale Nucleaire
+  req:1 nuclear
+
 *tradecron
   name:Cron Trader
   desc:Gagner 5000M de BTC!
   req:5000000000 money:earned
+
+*dansespace
+  name:Dans l'espace
+  desc:Mettre un Satellite en orbite
+  req:1 satellite
+
+*baleine
+  name:Baleine
+  desc:Gagner 100 milliards de BTC!
+  req:100000000000 money:earned
+
+*petitpas
+  name:Un petit pas pour Moon
+  desc:Construire la Base Lunaire
+  req:1 moonbase
+
+*schrodinger
+  name:Chat de Schrodinger
+  desc:Acheter un Ordinateur Quantique
+  req:1 quantum
+
+*mythe
+  name:Le Mythe devient Realite
+  desc:Convaincre le Fantome de Satoshi
+  req:1 satoshi
+
+*tradelegende
+  name:Legende du Trading
+  desc:Gagner 100 000 milliards de BTC!
+  req:100000000000000 money:earned
