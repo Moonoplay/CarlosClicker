@@ -56,8 +56,11 @@ box-shadow:0 0 10px rgba(255,210,74,0.55);
 {
 opacity:0.55;
 }
-.thing-icon
+.thing-icon,.thing [class*="icon"]
 {
+background-size:contain !important;
+background-repeat:no-repeat !important;
+background-position:center !important;
 image-rendering:pixelated;
 }
 .thing-text
