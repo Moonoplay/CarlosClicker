@@ -67,6 +67,12 @@ image-rendering:pixelated;
 {
 background-size:48px 48px !important;
 }
+.bigButton .thing-icon,.thing.bigButton .thing-icon
+{
+background-size:contain !important;
+background-position:center center !important;
+background-repeat:no-repeat !important;
+}
 .thing-text
 {
 font-size:20px;
@@ -592,7 +598,7 @@ Upgrades
 *sandrine
   name:Sandrine
   icon:https://raw.githubusercontent.com/Moonoplay/CarlosClicker/refs/heads/main/sandrine.png
-  desc:Sandrine, la femme de Carlos, motive toute l'équipe. Effet : la production de tous les Carlos (Carlos, Super, Mega et Giga) est multipliée par 1,5. Se débloque avec 10 Carlos.
+  desc:Sandrine, la RH, motive toute l'équipe. Effet : la production de tous les Carlos (Carlos, Super, Mega et Giga) est multipliée par 1,5. Se débloque avec 10 Carlos.
   cost:2500 money
   passive:multiply money yield of printer by 1.5
   passive:multiply money yield of superprinter by 1.5
