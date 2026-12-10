@@ -4,7 +4,26 @@ Let's make a game!
   forum post:3546
 
 Layout
-  use default
+*main
+  contains:res, buttons
+*res
+  contains:Resources
+  class:fullWidth
+*buttons
+  contains:Buttons
+*store
+  contains:buildings
+*buildings
+  contains:BulkDisplay, Buildings
+  header:Buildings
+  tooltip origin:left
+*upgrades
+  in:main
+  contains:Upgrades
+  header:Upgrades
+  costs:hide
+  names:hide
+  tooltip origin:right
 
 Settings
   background:https://static.vecteezy.com/ti/vecteur-libre/p1/9879938-pixel-art-or-et-minerais-recevant-mine-avec-chariot-fond-8bit-vectoriel.jpg
@@ -160,11 +179,28 @@ display:block;
 .box-header:has(~ #box-things-Upgrades)
 {
 cursor:pointer;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:8px;
 }
 .box-header:has(~ #box-things-Upgrades)::after
 {
-content:" \25BC";
-font-size:16px;
+content:"\25BC";
+font-size:14px;
+color:#ffd24a;
+}
+.box-header:has(~ #box-things-Upgrades) ~ .box-bit
+{
+display:none;
+}
+#box-upgrades
+{
+position:fixed;
+left:10px;
+top:115px;
+width:290px;
+z-index:30;
 }
 
 Resources
