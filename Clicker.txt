@@ -147,6 +147,26 @@ border:2px solid #ffd24a;
 color:#f4e6c3;
 }
 
+#box-things-Upgrades
+{
+display:none;
+max-height:calc(100vh - 120px);
+overflow-y:auto;
+}
+.box-header:hover ~ #box-things-Upgrades,#box-things-Upgrades:hover
+{
+display:block;
+}
+.box-header:has(~ #box-things-Upgrades)
+{
+cursor:pointer;
+}
+.box-header:has(~ #box-things-Upgrades)::after
+{
+content:" \25BC";
+font-size:16px;
+}
+
 Resources
 *money
   name:Bitcoin
