@@ -12,13 +12,12 @@ Layout
 *buttons
   contains:Buttons
 *store
-  contains:buildings
+  contains:buildings, upgrades
 *buildings
   contains:BulkDisplay, Buildings
   header:Buildings
   tooltip origin:left
 *upgrades
-  in:main
   contains:Upgrades
   header:Upgrades
   costs:hide
