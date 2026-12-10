@@ -168,7 +168,7 @@ color:#f4e6c3;
 #box-things-Upgrades
 {
 display:none;
-max-height:calc(100vh - 120px);
+max-height:calc(100vh - 200px);
 overflow-y:auto;
 }
 .box-header:hover ~ #box-things-Upgrades,#box-things-Upgrades:hover
@@ -192,6 +192,20 @@ color:#ffd24a;
 .box-header:has(~ #box-things-Upgrades) ~ .box-bit
 {
 display:none;
+}
+#box-store #box-buildings
+{
+width:100% !important;
+}
+#box-things-Buildings
+{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:stretch;
+}
+#box-things-Buildings .thing
+{
+width:auto;
 }
 #box-upgrades
 {
