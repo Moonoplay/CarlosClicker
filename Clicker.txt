@@ -181,10 +181,10 @@ background:none !important;
 #box-buildings
 {
 position:fixed;
-top:0;
+top:150px;
 right:0;
 width:340px;
-max-height:calc(100% - 10px);
+max-height:calc(100% - 160px);
 overflow-y:auto;
 z-index:20;
 }
@@ -194,12 +194,178 @@ position:fixed;
 left:10px;
 top:150px;
 width:290px;
+height:auto !important;
+overflow:visible !important;
 z-index:30;
 }
 #box-things-Upgrades
 {
 max-height:calc(100vh - 240px);
 overflow-y:auto;
+}
+@keyframes popIn
+{
+from{opacity:0;transform:translateY(14px) scale(0.96);}
+to{opacity:1;transform:none;}
+}
+@keyframes affordPulse
+{
+0%,100%{box-shadow:0 2px 0 rgba(0,0,0,0.6),0 0 3px rgba(255,210,74,0.15);}
+50%{box-shadow:0 2px 0 rgba(0,0,0,0.6),0 0 16px rgba(255,210,74,0.75);}
+}
+@keyframes shine
+{
+from{left:-70%;}
+to{left:130%;}
+}
+@keyframes coinFloat
+{
+0%,100%{transform:translateY(0) rotate(0deg);}
+50%{transform:translateY(-10px) rotate(2deg);}
+}
+@keyframes coinGlow
+{
+0%,100%{filter:drop-shadow(0 0 10px rgba(255,170,0,0.6));}
+50%{filter:drop-shadow(0 0 30px rgba(255,220,80,1));}
+}
+@keyframes headerShift
+{
+from{background-position:0% 50%;}
+to{background-position:200% 50%;}
+}
+@keyframes resPulse
+{
+0%,100%{box-shadow:0 0 4px rgba(247,147,26,0.2);}
+50%{box-shadow:0 0 18px rgba(247,147,26,0.7);}
+}
+@keyframes embers
+{
+from{background-position:0 0;}
+to{background-position:0 -240px;}
+}
+@keyframes tipIn
+{
+from{opacity:0;transform:scale(0.94);}
+to{opacity:1;transform:none;}
+}
+#game::before
+{
+content:"";
+position:absolute;
+left:0;
+top:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+opacity:0.55;
+background-image:radial-gradient(2px 2px at 30px 40px,#ffe9a8,transparent),radial-gradient(2px 2px at 110px 150px,#ffd24a,transparent),radial-gradient(1.5px 1.5px at 180px 80px,#ffffff,transparent),radial-gradient(2px 2px at 60px 210px,#f7931a,transparent),radial-gradient(1.5px 1.5px at 220px 190px,#ffe9a8,transparent);
+background-size:260px 240px;
+animation:embers 14s linear infinite;
+}
+.box-header
+{
+background:linear-gradient(90deg,rgba(12,16,28,0.92),rgba(70,50,10,0.92),rgba(12,16,28,0.92));
+background-size:200% 100%;
+animation:headerShift 7s linear infinite;
+}
+.thing
+{
+position:relative;
+overflow:hidden;
+animation:popIn 0.45s ease-out;
+}
+.thing::after
+{
+content:"";
+position:absolute;
+top:0;
+left:-70%;
+width:40%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,0.28),transparent);
+transform:skewX(-20deg);
+pointer-events:none;
+}
+.thing:hover::after
+{
+animation:shine 0.7s ease-out;
+}
+.building:not(.dim),.upgrade:not(.dim)
+{
+animation:popIn 0.45s ease-out,affordPulse 2.4s ease-in-out 0.45s infinite;
+}
+.thing .thing-icon
+{
+transition:transform 0.18s ease;
+}
+.thing:hover .thing-icon
+{
+transform:scale(1.18) rotate(-4deg);
+}
+#box-res .thing
+{
+animation:resPulse 3s ease-in-out infinite;
+}
+.bigButton,.thing.bigButton
+{
+overflow:visible !important;
+animation:none !important;
+}
+.thing.bigButton::after
+{
+display:none;
+}
+.bigButton .thing-icon
+{
+animation:coinFloat 3.2s ease-in-out infinite,coinGlow 2.4s ease-in-out infinite;
+}
+.bigButton:hover .thing-icon
+{
+animation:coinFloat 1.2s ease-in-out infinite,coinGlow 0.9s ease-in-out infinite;
+}
+.tooltip
+{
+animation:tipIn 0.15s ease-out;
+}
+@media (orientation:portrait)
+{
+#game
+{
+font-size:22px;
+}
+#box-buildings
+{
+top:auto;
+bottom:0;
+left:50%;
+right:0;
+width:50%;
+height:44%;
+max-height:none;
+}
+#box-upgrades
+{
+top:auto;
+bottom:0;
+left:0;
+width:50%;
+height:44% !important;
+overflow-y:auto !important;
+}
+#box-things-Upgrades
+{
+max-height:none;
+overflow:visible;
+}
+.thing.bigButton
+{
+top:38% !important;
+}
+.thing
+{
+padding:8px 10px;
+}
 }
 
 Resources
