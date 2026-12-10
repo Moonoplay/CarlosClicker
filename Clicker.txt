@@ -167,45 +167,18 @@ color:#f4e6c3;
 
 #box-things-Upgrades
 {
-display:none;
 max-height:calc(100vh - 200px);
 overflow-y:auto;
 }
-.box-header:hover ~ #box-things-Upgrades,#box-things-Upgrades:hover
+#box-buildings
 {
-display:block;
-}
-.box-header:has(~ #box-things-Upgrades)
-{
-cursor:pointer;
-display:flex;
-justify-content:center;
-align-items:center;
-gap:8px;
-}
-.box-header:has(~ #box-things-Upgrades)::after
-{
-content:"\25BC";
-font-size:14px;
-color:#ffd24a;
-}
-.box-header:has(~ #box-things-Upgrades) ~ .box-bit
-{
-display:none;
-}
-#box-store #box-buildings
-{
-width:100% !important;
-}
-#box-things-Buildings
-{
-display:grid;
-grid-template-columns:1fr 1fr;
-align-items:stretch;
-}
-#box-things-Buildings .thing
-{
-width:auto;
+position:fixed;
+right:0;
+top:auto;
+width:340px;
+max-height:calc(100vh - 20px);
+overflow-y:auto;
+z-index:20;
 }
 #box-upgrades
 {
